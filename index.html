@@ -1,0 +1,964 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Luis Anselmo Zuñiga Armas — Desarrollador Web Frontend</title>
+  <meta name="description" content="Portafolio profesional de Luis Anselmo Zuñiga Armas, Desarrollador Web Frontend e Ingeniero en Tecnologías de la Información y Comunicación. Proyectos, experiencia y contacto.">
+  <meta name="author" content="Luis Anselmo Zuñiga Armas">
+
+  <!-- Open Graph / Redes sociales -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Luis Anselmo Zuñiga Armas — Desarrollador Web Frontend">
+  <meta property="og:description" content="Portafolio web: proyectos frontend, experiencia técnica, formación y contacto.">
+  <meta property="og:image" content="assets/img/project-portfolio.webp">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+
+  <!-- Tipografía Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a href="#contenido-principal" class="skip-link">Saltar al contenido</a>
+
+  <div class="layout">
+    <!-- ====================================================================
+         Sidebar de perfil
+         ==================================================================== -->
+    <aside class="sidebar surface-card" id="sidebar" aria-label="Información personal y contacto">
+      <div class="sidebar-top-actions">
+        <button
+          type="button"
+          class="theme-toggle"
+          id="theme-toggle"
+          aria-label="Cambiar entre tema oscuro y claro"
+          title="Cambiar tema"
+        >
+          <svg class="icon-moon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/>
+          </svg>
+          <svg class="icon-sun" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+          </svg>
+        </button>
+
+        <button
+          type="button"
+          class="sidebar-toggle"
+          id="sidebar-toggle"
+          aria-expanded="false"
+          aria-controls="sidebar-details"
+          aria-label="Mostrar información de contacto"
+        >
+          <span class="sidebar-toggle-label">Mostrar contacto</span>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="m6 9 6 6 6-6"/>
+          </svg>
+        </button>
+      </div>
+
+      <div class="sidebar-header">
+        <div class="avatar-frame">
+          <img
+            src="assets/img/avatar.webp"
+            alt="Retrato de Luis Anselmo Zuñiga Armas"
+            width="136"
+            height="136"
+          >
+        </div>
+
+        <div class="profile-identity">
+          <h1 class="profile-name">Luis Anselmo Zuñiga</h1>
+          <span class="role-badge">Desarrollador Web Frontend</span>
+        </div>
+      </div>
+
+      <div class="sidebar-cta">
+        <a
+          href="assets/docs/cv-luis-anselmo-zuniga.pdf"
+          download="CV-Luis-Anselmo-Zuniga-Armas.pdf"
+          class="btn btn-accent"
+        >
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+            <polyline points="7 10 12 15 17 10"/>
+            <line x1="12" y1="15" x2="12" y2="3"/>
+          </svg>
+          Descargar CV
+        </a>
+
+        <a
+          href="https://github.com/AnselmoZu920"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn-secondary"
+        >
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55v-2.16c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.47.11-3.06 0 0 .97-.31 3.18 1.18a11.06 11.06 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.77.11 3.06.74.8 1.19 1.83 1.19 3.09 0 4.42-2.69 5.4-5.26 5.68.42.36.79 1.06.79 2.14v3.17c0 .31.21.66.79.55A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/>
+          </svg>
+          GitHub
+        </a>
+      </div>
+
+      <div class="sidebar-details" id="sidebar-details">
+        <div class="sidebar-details-inner">
+          <div class="divider"></div>
+
+          <ul class="contact-list">
+            <li class="contact-item">
+              <div class="icon-box" aria-hidden="true">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                  <rect width="20" height="16" x="2" y="4" rx="2"/>
+                  <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+                </svg>
+              </div>
+              <div class="contact-info">
+                <span class="contact-label">Correo</span>
+                <div class="contact-row-inline">
+                  <a href="mailto:anselmozu90@gmail.com" class="contact-value">anselmozu90@gmail.com</a>
+                  <button
+                    type="button"
+                    class="copy-mini-btn"
+                    data-copy="anselmozu90@gmail.com"
+                    aria-label="Copiar correo electrónico"
+                    title="Copiar correo"
+                  >
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <rect width="14" height="14" x="8" y="8" rx="2" ry="2"/>
+                      <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/>
+                    </svg>
+                  </button>
+                </div>
+              </div>
+            </li>
+
+            <li class="contact-item">
+              <div class="icon-box" aria-hidden="true">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/>
+                  <circle cx="12" cy="10" r="3"/>
+                </svg>
+              </div>
+              <div class="contact-info">
+                <span class="contact-label">Ubicación</span>
+                <span class="contact-value">Estado de México, México</span>
+              </div>
+            </li>
+
+            <li class="contact-item">
+              <div class="icon-box" aria-hidden="true">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M22 10v6M2 10l10-5 10 5-10 5z"/>
+                  <path d="M6 12v5c3 3 9 3 12 0v-5"/>
+                </svg>
+              </div>
+              <div class="contact-info">
+                <span class="contact-label">Formación</span>
+                <span class="contact-value">Ing. en TIC — ITTLA</span>
+              </div>
+            </li>
+
+            <li class="contact-item">
+              <div class="icon-box" aria-hidden="true">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                  <rect width="20" height="14" x="2" y="7" rx="2" ry="2"/>
+                  <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/>
+                </svg>
+              </div>
+              <div class="contact-info">
+                <span class="contact-label">Especialidad</span>
+                <span class="contact-value">Frontend &amp; Bases de Datos</span>
+              </div>
+            </li>
+          </ul>
+
+          <div class="divider"></div>
+
+          <ul class="social-list" aria-label="Redes sociales">
+            <li>
+              <a
+                href="https://www.linkedin.com/in/anselmozu/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="social-link"
+                aria-label="LinkedIn"
+                title="LinkedIn"
+              >
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z"/>
+                </svg>
+              </a>
+            </li>
+            <li>
+              <a
+                href="https://github.com/AnselmoZu920"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="social-link"
+                aria-label="GitHub"
+                title="GitHub"
+              >
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55v-2.16c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.47.11-3.06 0 0 .97-.31 3.18 1.18a11.06 11.06 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.77.11 3.06.74.8 1.19 1.83 1.19 3.09 0 4.42-2.69 5.4-5.26 5.68.42.36.79 1.06.79 2.14v3.17c0 .31.21.66.79.55A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/>
+                </svg>
+              </a>
+            </li>
+            <li>
+              <a
+                href="https://www.instagram.com/anselmo_zu/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="social-link"
+                aria-label="Instagram"
+                title="Instagram"
+              >
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect width="20" height="20" x="2" y="2" rx="5" ry="5"/>
+                  <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+                  <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+                </svg>
+              </a>
+            </li>
+            <li>
+              <a
+                href="https://twitter.com/AnselmoZuiga1"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="social-link"
+                aria-label="X (Twitter)"
+                title="X (Twitter)"
+              >
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+                </svg>
+              </a>
+            </li>
+            <li>
+              <a
+                href="https://www.tiktok.com/@anselmozu"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="social-link"
+                aria-label="TikTok"
+                title="TikTok"
+              >
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/>
+                </svg>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </aside>
+
+    <!-- ====================================================================
+         Contenido principal con pestañas
+         ==================================================================== -->
+    <main class="main-content surface-card" id="contenido-principal">
+      <nav class="navbar" aria-label="Secciones del portafolio">
+        <ul class="navbar-list" role="tablist">
+          <li role="presentation">
+            <button
+              type="button"
+              class="navbar-link is-active"
+              role="tab"
+              aria-selected="true"
+              aria-controls="panel-sobre-mi"
+              id="tab-sobre-mi"
+              data-tab="sobre-mi"
+            >
+              Sobre mí
+            </button>
+          </li>
+          <li role="presentation">
+            <button
+              type="button"
+              class="navbar-link"
+              role="tab"
+              aria-selected="false"
+              aria-controls="panel-curriculum"
+              id="tab-curriculum"
+              data-tab="curriculum"
+            >
+              Currículum
+            </button>
+          </li>
+          <li role="presentation">
+            <button
+              type="button"
+              class="navbar-link"
+              role="tab"
+              aria-selected="false"
+              aria-controls="panel-portafolio"
+              id="tab-portafolio"
+              data-tab="portafolio"
+            >
+              Portafolio
+            </button>
+          </li>
+          <li role="presentation">
+            <button
+              type="button"
+              class="navbar-link"
+              role="tab"
+              aria-selected="false"
+              aria-controls="panel-contacto"
+              id="tab-contacto"
+              data-tab="contacto"
+            >
+              Contacto
+            </button>
+          </li>
+        </ul>
+      </nav>
+
+      <!-- ==================================================================
+           Panel 1: Sobre mí
+           ================================================================== -->
+      <section
+        class="tab-panel is-active"
+        id="panel-sobre-mi"
+        role="tabpanel"
+        aria-labelledby="tab-sobre-mi"
+      >
+        <header class="section-header">
+          <h2 class="section-title">Sobre mí</h2>
+        </header>
+
+        <div class="about-copy">
+          <p>
+            Soy Luis Anselmo Zuñiga Armas, Técnico en Programación y estudiante de Ingeniería en
+            Tecnologías de la Información y Comunicación en el Instituto Tecnológico de Tlalnepantla
+            (ITTLA), enfocado en el desarrollo web Frontend.
+          </p>
+          <p>
+            Comencé en el desarrollo web en 2020 de forma autodidacta, creando proyectos funcionales
+            y fortaleciendo mi base en diseño de interfaces, bases de datos y redes. Busco construir
+            sitios claros, rápidos y adaptables, manteniendo siempre un aprendizaje constante. Fuera
+            del código, disfruto la fotografía y los videojuegos, áreas que originalmente me
+            motivaron a entrar en la programación.
+          </p>
+        </div>
+
+        <div class="subsection">
+          <h3 class="subsection-title">Lo que hago</h3>
+
+          <div class="services-grid">
+            <article class="service-card">
+              <div class="service-head">
+                <div class="service-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="16 18 22 12 16 6"/>
+                    <polyline points="8 6 2 12 8 18"/>
+                  </svg>
+                </div>
+                <div>
+                  <h4 class="service-title">Desarrollo Web Frontend</h4>
+                  <p class="service-desc">
+                    Construcción de sitios y aplicaciones web semánticas, rápidas y mantenibles con
+                    consumo de APIs REST.
+                  </p>
+                </div>
+              </div>
+              <div class="tag-list">
+                <span class="tag">HTML5</span>
+                <span class="tag">CSS3</span>
+                <span class="tag">JavaScript</span>
+                <span class="tag">React</span>
+              </div>
+            </article>
+
+            <article class="service-card">
+              <div class="service-head">
+                <div class="service-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                    <rect width="18" height="18" x="3" y="3" rx="2"/>
+                    <path d="M3 9h18M9 21V9"/>
+                  </svg>
+                </div>
+                <div>
+                  <h4 class="service-title">Diseño Responsivo &amp; UI</h4>
+                  <p class="service-desc">
+                    Interfaces limpias enfocadas en usabilidad, accesibilidad y correcta adaptación
+                    a escritorio, tablet y móvil.
+                  </p>
+                </div>
+              </div>
+              <div class="tag-list">
+                <span class="tag">Responsive</span>
+                <span class="tag">Tailwind CSS</span>
+                <span class="tag">Bootstrap</span>
+                <span class="tag">UX / UI</span>
+              </div>
+            </article>
+
+            <article class="service-card">
+              <div class="service-head">
+                <div class="service-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                    <ellipse cx="12" cy="5" rx="9" ry="3"/>
+                    <path d="M3 5v14a9 3 0 0 0 18 0V5"/>
+                    <path d="M3 12a9 3 0 0 0 18 0"/>
+                  </svg>
+                </div>
+                <div>
+                  <h4 class="service-title">Bases de Datos &amp; Lógica</h4>
+                  <p class="service-desc">
+                    Modelado, consulta y administración de bases de datos relacionales, además de
+                    apoyo en análisis de sistemas.
+                  </p>
+                </div>
+              </div>
+              <div class="tag-list">
+                <span class="tag">SQL Server</span>
+                <span class="tag">PL/SQL</span>
+                <span class="tag">Python</span>
+                <span class="tag">C++</span>
+              </div>
+            </article>
+
+            <article class="service-card">
+              <div class="service-head">
+                <div class="service-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="2" y="2" width="20" height="8" rx="2" ry="2"/>
+                    <rect x="2" y="14" width="20" height="8" rx="2" ry="2"/>
+                    <line x1="6" y1="6" x2="6.01" y2="6"/>
+                    <line x1="6" y1="18" x2="6.01" y2="18"/>
+                  </svg>
+                </div>
+                <div>
+                  <h4 class="service-title">Redes &amp; Soporte TIC</h4>
+                  <p class="service-desc">
+                    Diseño e implementación de redes de cómputo, diagnóstico técnico y soporte a
+                    infraestructura empresarial.
+                  </p>
+                </div>
+              </div>
+              <div class="tag-list">
+                <span class="tag">Cisco CCNA</span>
+                <span class="tag">Redes</span>
+                <span class="tag">PowerShell</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================================================================
+           Panel 2: Currículum
+           ================================================================== -->
+      <section
+        class="tab-panel"
+        id="panel-curriculum"
+        role="tabpanel"
+        aria-labelledby="tab-curriculum"
+      >
+        <header class="section-header">
+          <h2 class="section-title">Currículum</h2>
+        </header>
+
+        <div class="timeline-group">
+          <div class="timeline-header">
+            <div class="icon-box" aria-hidden="true">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                <rect width="20" height="14" x="2" y="7" rx="2" ry="2"/>
+                <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/>
+              </svg>
+            </div>
+            <h3 class="subsection-title">Experiencia</h3>
+          </div>
+
+          <ol class="timeline-list">
+            <li class="timeline-item">
+              <h4 class="timeline-title">Auxiliar de Bases de Datos</h4>
+              <div class="timeline-meta">
+                <span class="timeline-org">Fiscalía General de la República</span>
+                <span aria-hidden="true">·</span>
+                <span class="timeline-period">Actual</span>
+              </div>
+              <ul class="timeline-bullets">
+                <li>Diseño y desarrollo de sistemas de bases de datos.</li>
+                <li>Diseño e implementación de redes de cómputo.</li>
+                <li>Apoyo técnico en el análisis de sistemas internos.</li>
+              </ul>
+            </li>
+
+            <li class="timeline-item">
+              <h4 class="timeline-title">Desarrollador Web Frontend</h4>
+              <div class="timeline-meta">
+                <span class="timeline-org">Freelance / Autodidacta</span>
+                <span aria-hidden="true">·</span>
+                <span class="timeline-period">2020 — Actual</span>
+              </div>
+              <ul class="timeline-bullets">
+                <li>Desarrollo de sitios web a medida para negocios locales y proyectos personales.</li>
+                <li>Consumo de APIs públicas y creación de interfaces responsivas.</li>
+                <li>Formación continua mediante certificaciones técnicas especializadas.</li>
+              </ul>
+            </li>
+
+            <li class="timeline-item">
+              <h4 class="timeline-title">Auxiliar de Ingeniería en Sistemas</h4>
+              <div class="timeline-meta">
+                <span class="timeline-org">SAPASAC Coacalco</span>
+                <span aria-hidden="true">·</span>
+                <span class="timeline-period">2018</span>
+              </div>
+              <ul class="timeline-bullets">
+                <li>Implementación y soporte de redes locales.</li>
+                <li>Mantenimiento preventivo y correctivo a equipo de cómputo e impresoras.</li>
+                <li>Apoyo en procesos administrativos en el área de Recursos Humanos.</li>
+              </ul>
+            </li>
+          </ol>
+        </div>
+
+        <div class="timeline-group">
+          <div class="timeline-header">
+            <div class="icon-box" aria-hidden="true">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 10v6M2 10l10-5 10 5-10 5z"/>
+                <path d="M6 12v5c3 3 9 3 12 0v-5"/>
+              </svg>
+            </div>
+            <h3 class="subsection-title">Educación</h3>
+          </div>
+
+          <ol class="timeline-list">
+            <li class="timeline-item">
+              <h4 class="timeline-title">Ingeniería en Tecnologías de la Información y Comunicación (TIC)</h4>
+              <div class="timeline-meta">
+                <span class="timeline-org">Instituto Tecnológico de Tlalnepantla (ITTLA)</span>
+                <span aria-hidden="true">·</span>
+                <span class="timeline-period">2018 — Actual</span>
+              </div>
+            </li>
+
+            <li class="timeline-item">
+              <h4 class="timeline-title">Técnico en Programación</h4>
+              <div class="timeline-meta">
+                <span class="timeline-org">CECyTEM Coacalco</span>
+                <span aria-hidden="true">·</span>
+                <span class="timeline-period">2015 — 2018</span>
+              </div>
+            </li>
+          </ol>
+        </div>
+
+        <div class="subsection">
+          <h3 class="subsection-title">Habilidades y certificaciones</h3>
+
+          <div class="skills-card">
+            <div>
+              <h4 class="skill-group-title">Frontend</h4>
+              <ul class="skill-items">
+                <li class="skill-row">
+                  <span class="skill-name"><span class="skill-dot"></span>HTML5</span>
+                  <span class="skill-level">Avanzado</span>
+                </li>
+                <li class="skill-row">
+                  <span class="skill-name"><span class="skill-dot"></span>CSS3</span>
+                  <span class="skill-level">Intermedio</span>
+                </li>
+                <li class="skill-row">
+                  <span class="skill-name"><span class="skill-dot"></span>JavaScript</span>
+                  <span class="skill-level">Básico–Intermedio</span>
+                </li>
+                <li class="skill-row">
+                  <span class="skill-name"><span class="skill-dot"></span>Tailwind CSS</span>
+                  <span class="skill-level">En aprendizaje</span>
+                </li>
+                <li class="skill-row">
+                  <span class="skill-name"><span class="skill-dot"></span>React JS</span>
+                  <span class="skill-level">En aprendizaje</span>
+                </li>
+                <li class="skill-row">
+                  <span class="skill-name"><span class="skill-dot"></span>Bootstrap</span>
+                  <span class="skill-level">Básico</span>
+                </li>
+              </ul>
+            </div>
+
+            <div>
+              <h4 class="skill-group-title">Lenguajes y datos</h4>
+              <ul class="skill-items">
+                <li class="skill-row">
+                  <span class="skill-name"><span class="skill-dot"></span>SQL Server</span>
+                  <span class="skill-level">Intermedio</span>
+                </li>
+                <li class="skill-row">
+                  <span class="skill-name"><span class="skill-dot"></span>PL/SQL (Oracle)</span>
+                  <span class="skill-level">Intermedio</span>
+                </li>
+                <li class="skill-row">
+                  <span class="skill-name"><span class="skill-dot"></span>C++</span>
+                  <span class="skill-level">Intermedio</span>
+                </li>
+                <li class="skill-row">
+                  <span class="skill-name"><span class="skill-dot"></span>Python</span>
+                  <span class="skill-level">Básico</span>
+                </li>
+                <li class="skill-row">
+                  <span class="skill-name"><span class="skill-dot"></span>PowerShell</span>
+                  <span class="skill-level">Básico</span>
+                </li>
+              </ul>
+            </div>
+
+            <div>
+              <h4 class="skill-group-title">Certificaciones</h4>
+              <ul class="skill-items">
+                <li class="skill-row">
+                  <span class="skill-name"><span class="skill-dot"></span>HTML, CSS y JS</span>
+                  <span class="skill-level">freeCodeCamp</span>
+                </li>
+                <li class="skill-row">
+                  <span class="skill-name"><span class="skill-dot"></span>CCNA Networking</span>
+                  <span class="skill-level">Cisco</span>
+                </li>
+                <li class="skill-row">
+                  <span class="skill-name"><span class="skill-dot"></span>Python Essentials 1</span>
+                  <span class="skill-level">Cisco</span>
+                </li>
+                <li class="skill-row">
+                  <span class="skill-name"><span class="skill-dot"></span>C++</span>
+                  <span class="skill-level">EDteam</span>
+                </li>
+                <li class="skill-row">
+                  <span class="skill-name"><span class="skill-dot"></span>PL/SQL</span>
+                  <span class="skill-level">Oracle</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================================================================
+           Panel 3: Portafolio
+           ================================================================== -->
+      <section
+        class="tab-panel"
+        id="panel-portafolio"
+        role="tabpanel"
+        aria-labelledby="tab-portafolio"
+      >
+        <header class="section-header">
+          <h2 class="section-title">Portafolio</h2>
+        </header>
+
+        <!-- Filtros escritorio -->
+        <div class="filter-bar" role="group" aria-label="Filtrar proyectos por categoría">
+          <button type="button" class="filter-btn is-active" data-filter="todos">Todos</button>
+          <button type="button" class="filter-btn" data-filter="sitios-web">Sitios Web</button>
+          <button type="button" class="filter-btn" data-filter="apis-apps">APIs &amp; Apps</button>
+        </div>
+
+        <!-- Filtro móvil -->
+        <div class="filter-select-box" id="filter-select-box">
+          <button
+            type="button"
+            class="filter-select-trigger"
+            id="filter-select-trigger"
+            aria-expanded="false"
+            aria-controls="filter-select-menu"
+          >
+            <span id="filter-select-label">Todos</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="m6 9 6 6 6-6"/>
+            </svg>
+          </button>
+          <ul class="filter-select-menu" id="filter-select-menu">
+            <li><button type="button" class="filter-select-option is-active" data-filter="todos">Todos</button></li>
+            <li><button type="button" class="filter-select-option" data-filter="sitios-web">Sitios Web</button></li>
+            <li><button type="button" class="filter-select-option" data-filter="apis-apps">APIs &amp; Apps</button></li>
+          </ul>
+        </div>
+
+        <div class="projects-grid" id="projects-grid">
+          <!-- Proyecto 1 -->
+          <article class="project-card" data-category="sitios-web" data-project-id="spalua">
+            <button type="button" class="project-trigger" aria-label="Ver detalles de Centro Terapéutico y Spa Lúa">
+              <div class="project-thumb">
+                <img
+                  src="assets/img/project-spalua.webp"
+                  alt="Vista previa del sitio Centro Terapéutico y Spa Lúa"
+                  width="1200"
+                  height="600"
+                  loading="lazy"
+                >
+                <div class="project-overlay" aria-hidden="true">
+                  <span class="project-eye">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"/>
+                      <circle cx="12" cy="12" r="3"/>
+                    </svg>
+                  </span>
+                </div>
+              </div>
+              <div class="project-body">
+                <h3 class="project-title">Centro Terapéutico y Spa Lúa</h3>
+                <span class="project-category">Sitios Web</span>
+                <p class="project-summary">
+                  Sitio informativo y de servicios para un centro de masajes, quiropráctica y cosmiatría.
+                </p>
+              </div>
+            </button>
+            <div class="project-footer">
+              <div class="tag-list">
+                <span class="tag">HTML5</span>
+                <span class="tag">CSS3</span>
+                <span class="tag">JavaScript</span>
+              </div>
+              <div class="project-quick-links">
+                <a href="https://spalua.netlify.app" target="_blank" rel="noopener noreferrer" class="link-chip">Sitio</a>
+                <a href="https://github.com/AnselmoZu920/CentroSpaLua" target="_blank" rel="noopener noreferrer" class="link-chip">Código</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Proyecto 2 -->
+          <article class="project-card" data-category="apis-apps" data-project-id="pokedex">
+            <button type="button" class="project-trigger" aria-label="Ver detalles de PokéDex Interactiva">
+              <div class="project-thumb">
+                <img
+                  src="assets/img/project-pokedex.webp"
+                  alt="Vista previa de la aplicación PokéDex"
+                  width="1200"
+                  height="600"
+                  loading="lazy"
+                >
+                <div class="project-overlay" aria-hidden="true">
+                  <span class="project-eye">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"/>
+                      <circle cx="12" cy="12" r="3"/>
+                    </svg>
+                  </span>
+                </div>
+              </div>
+              <div class="project-body">
+                <h3 class="project-title">PokéDex Interactiva</h3>
+                <span class="project-category">APIs &amp; Apps</span>
+                <p class="project-summary">
+                  Aplicación web conectada a PokéAPI con paginación ordenada, tarjetas interactivas y estadísticas base.
+                </p>
+              </div>
+            </button>
+            <div class="project-footer">
+              <div class="tag-list">
+                <span class="tag">JavaScript</span>
+                <span class="tag">PokéAPI</span>
+                <span class="tag">CSS3</span>
+              </div>
+              <div class="project-quick-links">
+                <a href="pokedex/index.html" class="link-chip">Demo</a>
+                <a href="https://github.com/AnselmoZu920/PokeDex" target="_blank" rel="noopener noreferrer" class="link-chip">Código</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Proyecto 3 -->
+          <article class="project-card" data-category="sitios-web" data-project-id="portfolio">
+            <button type="button" class="project-trigger" aria-label="Ver detalles de Portafolio Personal LAZA">
+              <div class="project-thumb">
+                <img
+                  src="assets/img/project-portfolio.webp"
+                  alt="Vista previa del Portafolio Personal de Luis Anselmo Zuñiga"
+                  width="1200"
+                  height="600"
+                  loading="lazy"
+                >
+                <div class="project-overlay" aria-hidden="true">
+                  <span class="project-eye">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"/>
+                      <circle cx="12" cy="12" r="3"/>
+                    </svg>
+                  </span>
+                </div>
+              </div>
+              <div class="project-body">
+                <h3 class="project-title">Portafolio Personal (LAZA)</h3>
+                <span class="project-category">Sitios Web</span>
+                <p class="project-summary">
+                  Sitio personal diseñado con una estética neutra, accesible y responsiva para presentar experiencia y proyectos.
+                </p>
+              </div>
+            </button>
+            <div class="project-footer">
+              <div class="tag-list">
+                <span class="tag">HTML5</span>
+                <span class="tag">CSS3</span>
+                <span class="tag">JavaScript</span>
+              </div>
+              <div class="project-quick-links">
+                <a href="https://anselmozu.netlify.app" target="_blank" rel="noopener noreferrer" class="link-chip">Sitio</a>
+                <a href="https://github.com/AnselmoZu920/Portafolio-LAZA" target="_blank" rel="noopener noreferrer" class="link-chip">Código</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- ==================================================================
+           Panel 4: Contacto
+           ================================================================== -->
+      <section
+        class="tab-panel"
+        id="panel-contacto"
+        role="tabpanel"
+        aria-labelledby="tab-contacto"
+      >
+        <header class="section-header">
+          <h2 class="section-title">Contacto</h2>
+        </header>
+
+        <div class="contact-cards">
+          <div class="contact-card">
+            <div class="contact-card-left">
+              <div class="icon-box" aria-hidden="true">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                  <rect width="20" height="16" x="2" y="4" rx="2"/>
+                  <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+                </svg>
+              </div>
+              <div class="contact-info">
+                <span class="contact-label">Correo electrónico</span>
+                <a href="mailto:anselmozu90@gmail.com" class="contact-value">anselmozu90@gmail.com</a>
+              </div>
+            </div>
+            <button type="button" class="btn btn-secondary" data-copy="anselmozu90@gmail.com">
+              Copiar
+            </button>
+          </div>
+
+          <div class="contact-card">
+            <div class="contact-card-left">
+              <div class="icon-box" aria-hidden="true">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z"/>
+                </svg>
+              </div>
+              <div class="contact-info">
+                <span class="contact-label">LinkedIn</span>
+                <span class="contact-value">/in/anselmozu</span>
+              </div>
+            </div>
+            <a
+              href="https://www.linkedin.com/in/anselmozu/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-secondary"
+            >
+              Abrir
+            </a>
+          </div>
+        </div>
+
+        <form class="contact-form" id="contact-form" novalidate>
+          <h3 class="subsection-title">Enviar mensaje</h3>
+
+          <div class="form-grid">
+            <div class="form-field">
+              <label for="contact-name" class="form-label">Nombre</label>
+              <input
+                type="text"
+                id="contact-name"
+                name="name"
+                class="form-input"
+                placeholder="Tu nombre completo"
+                autocomplete="name"
+                required
+              >
+            </div>
+
+            <div class="form-field">
+              <label for="contact-email" class="form-label">Correo electrónico</label>
+              <input
+                type="email"
+                id="contact-email"
+                name="email"
+                class="form-input"
+                placeholder="nombre@correo.com"
+                autocomplete="email"
+                required
+              >
+            </div>
+          </div>
+
+          <div class="form-field">
+            <label for="contact-message" class="form-label">Mensaje</label>
+            <textarea
+              id="contact-message"
+              name="message"
+              class="form-textarea"
+              placeholder="Cuéntame sobre tu proyecto o propuesta..."
+              required
+            ></textarea>
+          </div>
+
+          <div class="form-actions">
+            <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+            <button type="submit" class="btn btn-accent">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="22" y1="2" x2="11" y2="13"/>
+                <polygon points="22 2 15 22 11 13 2 9 22 2"/>
+              </svg>
+              Enviar correo
+            </button>
+          </div>
+        </form>
+      </section>
+
+      <footer class="site-meta-footer">
+        <span>© <span id="current-year">2026</span> Luis Anselmo Zuñiga Armas</span>
+        <span>Hecho con HTML, CSS y JavaScript</span>
+      </footer>
+    </main>
+  </div>
+
+  <!-- ======================================================================
+       Modal de detalle de proyecto
+       ====================================================================== -->
+  <div
+    class="modal-backdrop"
+    id="project-modal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modal-title"
+    hidden
+  >
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" id="modal-close" aria-label="Cerrar ventana">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18"/>
+          <line x1="6" y1="6" x2="18" y2="18"/>
+        </svg>
+      </button>
+
+      <div class="modal-image-wrap">
+        <img id="modal-image" src="" alt="" width="1200" height="600">
+      </div>
+
+      <p class="modal-category" id="modal-category"></p>
+      <h3 class="modal-title" id="modal-title"></h3>
+      <p class="modal-description" id="modal-description"></p>
+      <div class="tag-list modal-stack" id="modal-stack"></div>
+      <div class="modal-actions" id="modal-actions"></div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
