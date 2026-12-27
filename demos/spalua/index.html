@@ -1,0 +1,698 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Centro Terapéutico y Spa Lúa — Quiropráctica y Cosmiatría</title>
+  <meta name="description" content="Centro Terapéutico Integral, Estética Corporal y Spa Lúa en Coacalco y Gustavo A. Madero. Más de 30 tratamientos en quiropráctica, rehabilitación física y cosmiatría avanzada.">
+  <link rel="icon" type="image/webp" href="img/logo.webp">
+
+  <!-- Tipografías editoriales -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a href="#inicio" class="skip-link">Saltar al contenido</a>
+
+  <!-- ======================================================================
+       Navegación principal
+       ====================================================================== -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <div class="brand-group">
+        <a href="#inicio" class="brand" aria-label="Centro Terapéutico y Spa Lúa, inicio">
+          <img src="img/logo.webp" alt="Logotipo de Spa Lúa" class="brand-logo" width="44" height="36">
+          <span class="brand-text">
+            <span class="brand-name">Spa Lúa</span>
+            <span class="brand-sub">Centro Terapéutico</span>
+          </span>
+        </a>
+        <a href="../../index.html#portafolio" class="portfolio-back" title="Volver al portafolio de Anselmo Zuñiga">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="m15 18-6-6 6-6"/>
+          </svg>
+          Portafolio
+        </a>
+      </div>
+
+      <nav class="nav-links" aria-label="Navegación principal">
+        <a href="#especialidades" class="nav-link">Especialidades</a>
+        <a href="#tratamientos" class="nav-link">Tratamientos</a>
+        <a href="#nosotros" class="nav-link">Nosotros</a>
+        <a href="#sucursales" class="nav-link">Sucursales</a>
+        <a href="#agendar" class="nav-link">Agendar</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#agendar" class="btn btn-primary btn-sm header-cta">Agendar cita</a>
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menu-toggle"
+          aria-expanded="false"
+          aria-controls="mobile-menu"
+          aria-label="Abrir menú de navegación"
+        >
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7"/>
+            <line x1="4" y1="12" x2="20" y2="12"/>
+            <line x1="4" y1="17" x2="20" y2="17"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-menu" id="mobile-menu">
+      <ul class="mobile-menu-list">
+        <li><a href="#especialidades">Especialidades</a></li>
+        <li><a href="#tratamientos">Tratamientos (31)</a></li>
+        <li><a href="#nosotros">Sobre Nosotros</a></li>
+        <li><a href="#sucursales">Sucursales y Horarios</a></li>
+        <li><a href="#agendar">Agendar cita</a></li>
+        <li><a href="../../index.html#portafolio">← Volver al Portafolio</a></li>
+      </ul>
+      <a href="#agendar" class="btn btn-primary" style="width: 100%;">Agendar mi cita ahora</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- ====================================================================
+         Hero Editorial
+         ==================================================================== -->
+    <section class="hero" id="inicio">
+      <div class="container hero-grid">
+        <div>
+          <div class="hero-meta">
+            <span class="status-pill" id="live-status-pill">
+              <span class="status-dot" aria-hidden="true"></span>
+              <span id="live-status-text">Lun–Sáb · 9:00 – 20:00</span>
+            </span>
+            <span>Coacalco &amp; Gustavo A. Madero</span>
+          </div>
+
+          <h1 class="hero-title">
+            Bienestar integral para tu <em>cuerpo, mente y piel</em>
+          </h1>
+
+          <p class="hero-copy">
+            Somos un centro terapéutico conformado por profesionales certificados y dedicados a tu salud.
+            Combinamos quiropráctica, rehabilitación física y cosmiatría avanzada para brindarte
+            tratamientos seguros y personalizados.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#agendar" class="btn btn-primary">
+              Agendar cita
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14"/>
+                <path d="m12 5 7 7-7 7"/>
+              </svg>
+            </a>
+            <a href="#tratamientos" class="btn btn-secondary">Explorar tratamientos</a>
+          </div>
+
+          <div class="hero-metrics">
+            <div>
+              <p class="metric-value">31</p>
+              <p class="metric-label">Tratamientos especializados</p>
+            </div>
+            <div>
+              <p class="metric-value">2</p>
+              <p class="metric-label">Sucursales en EdoMéx y CDMX</p>
+            </div>
+            <div>
+              <p class="metric-value">100%</p>
+              <p class="metric-label">Profesionales certificados</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-media">
+          <div class="hero-photo-frame">
+            <img
+              src="img/hero-spa.webp"
+              alt="Interior sereno del Centro Terapéutico y Spa Lúa con luz natural, camilla de madera y eucalipto"
+              width="1344"
+              height="756"
+            >
+          </div>
+
+          <div class="hero-float-card">
+            <p class="hero-quote">
+              “Hacer felices a nuestros pacientes, acompañándolos cada día hacia una vida más digna y saludable.”
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         Especialidades
+         ==================================================================== -->
+    <section class="section" id="especialidades">
+      <div class="container">
+        <div class="section-header-row reveal">
+          <span class="eyebrow">Áreas de atención</span>
+          <h2 class="section-heading">Dos especialidades diseñadas para <em>cuidarte por completo</em></h2>
+          <p class="section-lead">
+            Desde el alivio del dolor muscular y articular hasta protocolos de cuidado facial y estética corporal.
+          </p>
+        </div>
+
+        <div class="specialties-grid">
+          <article class="specialty-card reveal">
+            <div class="specialty-media">
+              <img
+                src="img/specialty-quiro.webp"
+                alt="Sesión de quiropráctica y terapia física en Spa Lúa"
+                width="960"
+                height="720"
+                loading="lazy"
+              >
+              <span class="specialty-badge">21 tratamientos</span>
+            </div>
+            <div class="specialty-body">
+              <h3 class="specialty-title">Quiropráctica, Rehabilitación y Fisioterapia</h3>
+              <p class="specialty-desc">
+                Atención especializada para columna, dolores musculares, recuperación física y fortalecimiento
+                del organismo mediante terapias manuales y alternativas.
+              </p>
+              <div class="pill-tags">
+                <span class="pill-tag">Acupuntura</span>
+                <span class="pill-tag">Ciática y Hernias</span>
+                <span class="pill-tag">Maderoterapia</span>
+                <span class="pill-tag">Sueroterapia</span>
+              </div>
+              <div class="specialty-footer">
+                <button type="button" class="btn btn-secondary btn-sm" data-jump-category="quiropractica">
+                  Ver tratamientos de Quiropráctica →
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="specialty-card specialty-card--rose reveal">
+            <div class="specialty-media">
+              <img
+                src="img/specialty-cosmiatria.webp"
+                alt="Tratamiento facial de cosmiatría avanzada en Spa Lúa"
+                width="960"
+                height="720"
+                loading="lazy"
+              >
+              <span class="specialty-badge">10 tratamientos</span>
+            </div>
+            <div class="specialty-body">
+              <h3 class="specialty-title">Cosmiatría Avanzada y Estética Cosmética</h3>
+              <p class="specialty-desc">
+                Tratamientos estéticos no invasivos y cuidado facial profesional para realzar tu belleza natural,
+                revitalizar la piel y mejorar tu bienestar diario.
+              </p>
+              <div class="pill-tags">
+                <span class="pill-tag">Tratamientos Faciales</span>
+                <span class="pill-tag">Drenaje Linfático</span>
+                <span class="pill-tag">Hilos PDO</span>
+                <span class="pill-tag">Control de Peso</span>
+              </div>
+              <div class="specialty-footer">
+                <button type="button" class="btn btn-secondary btn-sm" data-jump-category="cosmiatria">
+                  Ver tratamientos de Cosmiatría →
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         Explorador interactivo de los 31 tratamientos
+         ==================================================================== -->
+    <section class="section treatments-section" id="tratamientos">
+      <div class="container">
+        <div class="section-header-row reveal">
+          <span class="eyebrow">Catálogo interactivo</span>
+          <h2 class="section-heading">Encuentra el tratamiento <em>ideal para ti</em></h2>
+          <p class="section-lead">
+            Filtra por especialidad, busca por síntoma o selecciona uno o varios tratamientos para armar
+            tu solicitud de cita en segundos.
+          </p>
+        </div>
+
+        <div class="explorer-controls">
+          <div class="controls-top">
+            <div class="category-tabs" role="tablist" aria-label="Filtrar tratamientos por especialidad">
+              <button type="button" class="cat-tab is-active" data-category="todos" role="tab" aria-selected="true">
+                Todos (31)
+              </button>
+              <button type="button" class="cat-tab" data-category="quiropractica" role="tab" aria-selected="false">
+                Quiropráctica (21)
+              </button>
+              <button type="button" class="cat-tab" data-category="cosmiatria" role="tab" aria-selected="false">
+                Cosmiatría (10)
+              </button>
+            </div>
+
+            <div class="search-wrap">
+              <svg class="search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="11" cy="11" r="8"/>
+                <path d="m21 21-4.3-4.3"/>
+              </svg>
+              <input
+                type="search"
+                id="treatment-search"
+                class="search-input"
+                placeholder="Buscar tratamiento o síntoma..."
+                aria-label="Buscar tratamiento o síntoma"
+              >
+            </div>
+          </div>
+
+          <div class="goal-chips" role="group" aria-label="Filtrar por objetivo">
+            <span class="goal-label">Objetivo:</span>
+            <button type="button" class="goal-chip is-active" data-goal="todos">Todos</button>
+            <button type="button" class="goal-chip" data-goal="columna-dolor">Columna y dolor</button>
+            <button type="button" class="goal-chip" data-goal="bienestar">Bienestar e inmunidad</button>
+            <button type="button" class="goal-chip" data-goal="facial">Cuidado facial</button>
+            <button type="button" class="goal-chip" data-goal="corporal">Moldeo corporal</button>
+          </div>
+        </div>
+
+        <div class="results-meta">
+          <span id="results-count" aria-live="polite">Mostrando tratamientos</span>
+          <span id="selected-counter">0 seleccionados para tu cita</span>
+        </div>
+
+        <div class="treatments-grid" id="treatments-grid"></div>
+
+        <div class="show-more-wrap" id="show-more-wrap" hidden>
+          <button type="button" class="btn btn-secondary" id="show-more-btn">
+            Ver todos los tratamientos
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         Nosotros: Filosofía y Valores
+         ==================================================================== -->
+    <section class="section about-band" id="nosotros">
+      <div class="container">
+        <div class="section-header-row reveal">
+          <span class="eyebrow">Nuestra esencia</span>
+          <h2 class="section-heading">Cuidado humano con <em>vocación y experiencia</em></h2>
+        </div>
+
+        <div class="about-layout">
+          <div class="philosophy-card reveal">
+            <div class="philosophy-tabs" role="tablist" aria-label="Filosofía institucional">
+              <button type="button" class="phil-tab is-active" data-phil="mision" role="tab" aria-selected="true">Misión</button>
+              <button type="button" class="phil-tab" data-phil="vision" role="tab" aria-selected="false">Visión</button>
+              <button type="button" class="phil-tab" data-phil="objetivo" role="tab" aria-selected="false">Objetivo</button>
+            </div>
+
+            <div class="phil-panel is-active" id="phil-mision" role="tabpanel">
+              <h3>Nuestra Misión</h3>
+              <p>
+                Ser un instituto de aprendizaje y centro de rehabilitación reconocido en nuestra comunidad,
+                líder por la eficiencia en la enseñanza y el servicio, ofreciendo un trato cercano para
+                atender los problemas de salud corporal de nuestros pacientes a costos accesibles y mejorar
+                su calidad de vida.
+              </p>
+            </div>
+
+            <div class="phil-panel" id="phil-vision" role="tabpanel">
+              <h3>Nuestra Visión</h3>
+              <p>
+                Consolidarnos como un centro de rehabilitación digno y el mejor instituto de capacitación
+                de la zona, autosustentable y comprometido con brindar terapias alternativas de calidad en
+                beneficio de la población, expandiendo nuestra marca a nuevas comunidades.
+              </p>
+            </div>
+
+            <div class="phil-panel" id="phil-objetivo" role="tabpanel">
+              <h3>Nuestro Objetivo</h3>
+              <p>
+                Hacer felices a nuestros alumnos y pacientes de la comunidad, aprendiendo cada día y
+                acompañándolos en su incorporación a una vida más digna, profesional y saludable.
+              </p>
+            </div>
+          </div>
+
+          <div class="reveal">
+            <h3 class="values-title">Valores que nos distinguen</h3>
+            <ul class="values-grid">
+              <li class="value-pill"><span class="value-dot"></span>Liderazgo</li>
+              <li class="value-pill"><span class="value-dot"></span>Pasión</li>
+              <li class="value-pill"><span class="value-dot"></span>Diversidad</li>
+              <li class="value-pill"><span class="value-dot"></span>Calidad</li>
+              <li class="value-pill"><span class="value-dot"></span>Honestidad</li>
+              <li class="value-pill"><span class="value-dot"></span>Integridad</li>
+              <li class="value-pill"><span class="value-dot"></span>Trabajo en Equipo</li>
+              <li class="value-pill"><span class="value-dot"></span>Confianza</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         Sucursales y Horario de Atención
+         ==================================================================== -->
+    <section class="section" id="sucursales">
+      <div class="container">
+        <div class="section-header-row reveal">
+          <span class="eyebrow">Ubicación y horarios</span>
+          <h2 class="section-heading">Visítanos en cualquiera de <em>nuestras dos sucursales</em></h2>
+        </div>
+
+        <div class="branches-grid">
+          <div class="branch-card reveal">
+            <div class="branch-switcher" role="tablist" aria-label="Seleccionar sucursal">
+              <button type="button" class="branch-tab is-active" data-branch="coacalco" role="tab" aria-selected="true">
+                Sucursal Coacalco
+              </button>
+              <button type="button" class="branch-tab" data-branch="gam" role="tab" aria-selected="false">
+                Gustavo A. Madero
+              </button>
+            </div>
+
+            <div class="branch-info">
+              <h3 class="branch-name" id="branch-name">Sucursal Coacalco</h3>
+              <p class="branch-address" id="branch-address">
+                Gorriones, Parque Residencial Coacalco, 55720 San Francisco Coacalco, Méx.
+              </p>
+            </div>
+
+            <div class="map-frame">
+              <iframe
+                id="branch-map"
+                title="Mapa de ubicación de Sucursal Coacalco"
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3758.062171023702!2d-99.08468618517668!3d19.624639639597202!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x85d1f335a6a86045%3A0x29c343938b50e157!2sCentro%20Terap%C3%A9utico%20Lua!5e0!3m2!1ses-419!2smx!4v1661017433279!5m2!1ses-419!2smx"
+                referrerpolicy="no-referrer-when-downgrade"
+                allowfullscreen
+              ></iframe>
+            </div>
+
+            <div class="branch-actions">
+              <a
+                id="branch-directions"
+                href="https://www.google.com/maps/search/?api=1&query=19.6246396,-99.0846862"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-secondary btn-sm"
+              >
+                Cómo llegar en Google Maps ↗
+              </a>
+            </div>
+          </div>
+
+          <div class="hours-card reveal">
+            <div class="hours-header">
+              <h3 class="hours-title">Horario de atención</h3>
+              <span class="status-pill" id="hours-status-pill">
+                <span class="status-dot" aria-hidden="true"></span>
+                <span id="hours-status-text">Horario activo</span>
+              </span>
+            </div>
+
+            <ul class="hours-list" id="hours-list">
+              <li class="hours-row" data-day="1"><span>Lunes</span><span>9:00 am – 8:00 pm</span></li>
+              <li class="hours-row" data-day="2"><span>Martes</span><span>9:00 am – 8:00 pm</span></li>
+              <li class="hours-row" data-day="3"><span>Miércoles</span><span>9:00 am – 8:00 pm</span></li>
+              <li class="hours-row" data-day="4"><span>Jueves</span><span>9:00 am – 8:00 pm</span></li>
+              <li class="hours-row" data-day="5"><span>Viernes</span><span>9:00 am – 8:00 pm</span></li>
+              <li class="hours-row" data-day="6"><span>Sábado</span><span>9:00 am – 8:00 pm</span></li>
+              <li class="hours-row is-closed" data-day="0"><span>Domingo</span><span>Cerrado</span></li>
+            </ul>
+
+            <div class="contact-direct">
+              <a href="tel:+525510177649">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                </svg>
+                Teléfono y WhatsApp: (55) 1017-7649
+              </a>
+              <a href="mailto:institutoyspalua@gmail.com">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect width="20" height="16" x="2" y="4" rx="2"/>
+                  <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+                </svg>
+                institutoyspalua@gmail.com
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         Agendado interactivo por WhatsApp
+         ==================================================================== -->
+    <section class="section booking-section" id="agendar">
+      <div class="container">
+        <div class="section-header-row reveal">
+          <span class="eyebrow">Reserva en minutos</span>
+          <h2 class="section-heading">Agenda tu cita de forma <em>rápida y directa</em></h2>
+          <p class="section-lead">
+            Elige tu sucursal, los tratamientos de tu interés y tu horario preferido. Generamos tu
+            mensaje listo para confirmar por WhatsApp.
+          </p>
+        </div>
+
+        <div class="booking-grid">
+          <form class="booking-form-card reveal" id="booking-form" novalidate>
+            <div class="form-block">
+              <span class="field-label">1. Selecciona tu sucursal</span>
+              <div class="option-grid" role="radiogroup" aria-label="Sucursal para cita">
+                <button type="button" class="choice-pill is-active" data-book-branch="Sucursal Coacalco">
+                  Sucursal Coacalco
+                </button>
+                <button type="button" class="choice-pill" data-book-branch="Sucursal Gustavo A. Madero">
+                  Gustavo A. Madero
+                </button>
+              </div>
+            </div>
+
+            <div class="form-block">
+              <label for="quick-add-treatment" class="field-label">2. Tratamientos seleccionados</label>
+              <div class="selected-chips" id="booking-chips"></div>
+              <select id="quick-add-treatment" class="select-input" aria-label="Agregar tratamiento a la cita">
+                <option value="">+ Agregar un tratamiento del catálogo...</option>
+              </select>
+            </div>
+
+            <div class="form-block">
+              <span class="field-label">3. Horario preferido</span>
+              <div class="option-grid" role="radiogroup" aria-label="Horario preferido">
+                <button type="button" class="choice-pill is-active" data-book-slot="Mañana (9:00 – 13:00)">
+                  Mañana (9–13 h)
+                </button>
+                <button type="button" class="choice-pill" data-book-slot="Tarde (13:00 – 17:00)">
+                  Tarde (13–17 h)
+                </button>
+                <button type="button" class="choice-pill" data-book-slot="Noche (17:00 – 20:00)">
+                  Noche (17–20 h)
+                </button>
+              </div>
+            </div>
+
+            <div class="form-block form-row-2">
+              <div>
+                <label for="booking-name" class="field-label">Tu nombre</label>
+                <input type="text" id="booking-name" class="text-input" placeholder="Ej. María González" autocomplete="name">
+              </div>
+              <div>
+                <label for="booking-date" class="field-label">Fecha deseada (opcional)</label>
+                <input type="date" id="booking-date" class="text-input">
+              </div>
+            </div>
+
+            <div class="form-block">
+              <label for="booking-notes" class="field-label">Comentarios o síntoma (opcional)</label>
+              <textarea id="booking-notes" class="textarea-input" placeholder="Cuéntanos brevemente qué molestia tienes o si es tu primera visita..."></textarea>
+            </div>
+          </form>
+
+          <aside class="booking-summary-card reveal" aria-label="Resumen de solicitud de cita">
+            <h3 class="summary-title">Resumen de tu solicitud</h3>
+            <div class="summary-list">
+              <div class="summary-row">
+                <span class="summary-key">Sucursal</span>
+                <span class="summary-val" id="summary-branch">Sucursal Coacalco</span>
+              </div>
+              <div class="summary-row">
+                <span class="summary-key">Horario</span>
+                <span class="summary-val" id="summary-slot">Mañana (9:00 – 13:00)</span>
+              </div>
+              <div class="summary-row">
+                <span class="summary-key">Tratamientos</span>
+                <span class="summary-val" id="summary-treatments">Valoración general</span>
+              </div>
+            </div>
+
+            <p class="field-label">Vista previa del mensaje:</p>
+            <div class="preview-box" id="whatsapp-preview"></div>
+
+            <div class="summary-actions">
+              <a
+                href="#"
+                id="whatsapp-submit"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-whatsapp"
+              >
+                Confirmar cita por WhatsApp
+              </a>
+              <button type="button" id="copy-booking-btn" class="btn btn-secondary">
+                Copiar mensaje
+              </button>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ======================================================================
+       Pie de página
+       ====================================================================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">
+            <img src="img/logo.webp" alt="Spa Lúa" width="48" height="38">
+            <span class="footer-brand-name">Centro Terapéutico y Spa Lúa</span>
+          </div>
+          <p class="footer-desc">
+            Quiropráctica, rehabilitación física, cosmiatría avanzada y terapias alternativas para
+            mejorar tu bienestar integral.
+          </p>
+          <div class="footer-socials">
+            <a
+              href="https://www.instagram.com/parquespalua/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="footer-social-btn"
+              aria-label="Instagram de Spa Lúa"
+            >
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect width="20" height="20" x="2" y="2" rx="5" ry="5"/>
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+              </svg>
+            </a>
+            <a
+              href="https://www.facebook.com/institutodeterapiasalternanivasyspalua"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="footer-social-btn"
+              aria-label="Facebook de Spa Lúa"
+            >
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M13.5 22v-8h2.7l.4-3h-3.1V9.1c0-.9.3-1.5 1.6-1.5h1.6V4.9c-.3 0-1.3-.1-2.4-.1-2.4 0-4 1.5-4 4.1V11H7.6v3h2.7v8h3.2z"/>
+              </svg>
+            </a>
+            <a
+              href="mailto:institutoyspalua@gmail.com"
+              class="footer-social-btn"
+              aria-label="Enviar correo a Spa Lúa"
+            >
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect width="20" height="16" x="2" y="4" rx="2"/>
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <div>
+          <h4 class="footer-heading">Navegación</h4>
+          <ul class="footer-links">
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#especialidades">Especialidades</a></li>
+            <li><a href="#tratamientos">Catálogo de Tratamientos</a></li>
+            <li><a href="#nosotros">Sobre Nosotros</a></li>
+            <li><a href="#sucursales">Sucursales y Horarios</a></li>
+            <li><a href="#agendar">Agendar Cita</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-heading">Contacto</h4>
+          <ul class="footer-links">
+            <li>Gorriones, Parque Residencial Coacalco, 55720 San Francisco Coacalco, Méx.</li>
+            <li><a href="tel:+525510177649">Tel: (55) 1017-7649</a></li>
+            <li><a href="mailto:institutoyspalua@gmail.com">institutoyspalua@gmail.com</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© <span id="footer-year">2026</span> Centro Terapéutico y Spa Lúa. Todos los derechos reservados.</span>
+        <span>Diseño y desarrollo por <a href="../../index.html">Luis Anselmo Zuñiga</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Barra flotante de selección de tratamientos -->
+  <div class="selection-bar" id="selection-bar" aria-live="polite">
+    <span class="selection-bar-text" id="selection-bar-text">1 tratamiento seleccionado</span>
+    <a href="#agendar" class="btn">Ir a agendar →</a>
+  </div>
+
+  <!-- Botón flotante WhatsApp -->
+  <a
+    href="https://wa.me/5215510177649?text=Hola%2C%20buen%20d%C3%ADa.%20Me%20gustar%C3%ADa%20agendar%20una%20cita%20o%20conocer%20m%C3%A1s%20sobre%20los%20servicios%20de%20Spa%20L%C3%BAa."
+    target="_blank"
+    rel="noopener noreferrer"
+    class="floating-wa"
+    aria-label="Enviar mensaje por WhatsApp a Spa Lúa"
+    title="Escríbenos por WhatsApp"
+  >
+    <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2zm5.8 14.23c-.24.68-1.42 1.3-1.95 1.38-.5.08-1.12.11-1.81-.11-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.79-4.18-4.94-4.38-.14-.2-1.18-1.57-1.18-3 0-1.42.75-2.12 1.01-2.41.26-.29.58-.36.77-.36h.56c.18 0 .42-.07.66.5.24.58.83 2.02.9 2.17.07.15.12.32.02.52-.1.2-.15.32-.29.49-.15.17-.31.38-.44.51-.15.14-.3.3-.13.59.17.29.76 1.26 1.64 2.04 1.13 1 2.08 1.32 2.38 1.46.29.15.46.12.63-.07.17-.2.73-.85.93-1.14.19-.29.39-.24.66-.14.26.1 1.69.8 1.98.94.29.15.48.22.55.34.08.13.08.74-.16 1.42z"/>
+    </svg>
+  </a>
+
+  <!-- Modal de detalle de tratamiento -->
+  <div
+    class="modal-backdrop"
+    id="treatment-modal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="t-modal-title"
+    hidden
+  >
+    <div class="modal-card">
+      <button type="button" class="modal-close" id="t-modal-close" aria-label="Cerrar detalle">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18"/>
+          <line x1="6" y1="6" x2="18" y2="18"/>
+        </svg>
+      </button>
+
+      <span class="treatment-cat" id="t-modal-cat"></span>
+      <h3 class="modal-title" id="t-modal-title"></h3>
+      <p class="modal-desc" id="t-modal-desc"></p>
+
+      <div class="modal-highlights" id="t-modal-highlights"></div>
+
+      <div class="modal-actions">
+        <button type="button" class="btn btn-primary" id="t-modal-select">Agregar a mi cita</button>
+        <a href="#" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp" id="t-modal-wa">
+          Agendar por WhatsApp
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

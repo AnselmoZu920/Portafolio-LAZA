@@ -6,12 +6,13 @@
       title: 'Centro Terapéutico y Spa Lúa',
       category: 'Sitios Web',
       image: 'assets/img/project-spalua.webp',
-      imageAlt: 'Vista previa del sitio Centro Terapéutico y Spa Lúa',
+      imageAlt: 'Vista previa del sitio rediseñado Centro Terapéutico y Spa Lúa',
       description:
-        'Sitio web desarrollado para un centro especializado en masajes, quiropráctica, cosmiatría y estética corporal. Diseñado para presentar los servicios con claridad y facilitar el contacto de los clientes locales.',
-      stack: ['HTML5', 'CSS3', 'JavaScript', 'Diseño Responsivo'],
+        'Rediseño UI/UX editorial e interactivo para un centro de quiropráctica, rehabilitación física y cosmiatría avanzada. Incluye explorador con búsqueda de 31 tratamientos, selector de sucursales con mapas, horario en vivo y constructor de citas por WhatsApp.',
+      stack: ['HTML5', 'CSS3', 'JavaScript', 'UI/UX', 'WhatsApp Booking'],
       links: [
-        { label: 'Ver sitio', href: 'https://spalua.netlify.app', external: true, primary: true },
+        { label: 'Abrir rediseño interactivo', href: 'demos/spalua/index.html', external: false, primary: true },
+        { label: 'Versión anterior (Netlify)', href: 'https://spalua.netlify.app', external: true, primary: false },
         { label: 'Repositorio', href: 'https://github.com/AnselmoZu920/CentroSpaLua', external: true, primary: false }
       ]
     },
