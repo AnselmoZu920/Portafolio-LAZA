@@ -15,6 +15,19 @@
         { label: 'Repositorio', href: 'https://github.com/AnselmoZu920/CentroSpaLua', external: true, primary: false }
       ]
     },
+    'catalogo-natura': {
+      title: 'Catálogo Natura & Avon — Consultora Elizabeth',
+      category: 'Sitios Web',
+      image: 'assets/img/project-catalogo-natura.webp',
+      imageAlt: 'Vista previa del Catálogo Digital Natura y Avon de Consultora Elizabeth',
+      description:
+        'Catálogo digital interactivo para Consultora Elizabeth con revistas del ciclo vigente, búsqueda y filtrado por marca (Natura y Avon) y categoría, lista de pedido con cálculo estimado en MXN, pedidos especiales por código y envío directo por WhatsApp.',
+      stack: ['HTML5', 'CSS3', 'JavaScript', 'Catálogo Digital', 'WhatsApp'],
+      links: [
+        { label: 'Ver sitio', href: 'https://consultora-natura-eav.netlify.app/', external: true, primary: true },
+        { label: 'Repositorio', href: 'https://github.com/AnselmoZu920/catalogo-elizabeth', external: true, primary: false }
+      ]
+    },
     pokedex: {
       title: 'PokéDex Interactiva',
       category: 'APIs & Apps',
