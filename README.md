@@ -11,7 +11,6 @@ Portafolio personal modernizado con una estética neutra, tipografía limpia y a
 - **Animaciones simplificadas:** transiciones sutiles y soporte completo para `prefers-reduced-motion`.
 - **Portafolio interactivo:** filtrado por categoría (escritorio y selector móvil) y modal accesible de detalle para cada proyecto.
 - **Rendimiento y accesibilidad:** imágenes optimizadas en formato WebP, íconos SVG inline, navegación por teclado y etiquetas semánticas/ARIA.
-- **Sub-aplicación PokéDex incluida:** versión corregida en [`pokedex/`](pokedex/index.html) con paginación ordenada mediante `Promise.all` y manejo de errores frente a PokéAPI.
 
 ## Estructura del proyecto
 
@@ -28,14 +27,10 @@ Portafolio personal modernizado con una estética neutra, tipografía limpia y a
 │   └── img/
 │       ├── avatar.webp
 │       ├── favicon.svg
+│       ├── project-catalogo-natura.webp
 │       ├── project-pokedex.webp
 │       ├── project-portfolio.webp
 │       └── project-spalua.webp
-└── pokedex/
-    ├── index.html
-    ├── styles.css
-    ├── app.js
-    └── favicon.svg
 ```
 
 ## Desarrollo local

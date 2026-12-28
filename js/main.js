@@ -11,7 +11,7 @@
         'Sitio web editorial e interactivo para un centro de quiropráctica, rehabilitación física y cosmiatría avanzada. Incluye explorador con búsqueda de 31 tratamientos, selector de sucursales con mapas, horario en vivo y constructor de citas por WhatsApp.',
       stack: ['HTML5', 'CSS3', 'JavaScript', 'UI/UX', 'WhatsApp Booking'],
       links: [
-        { label: 'Ver sitio', href: 'demos/spalua/index.html', external: false, primary: true },
+        { label: 'Ver Sitio', href: 'https://spalua.netlify.app', external: true, primary: true },
         { label: 'Repositorio', href: 'https://github.com/AnselmoZu920/CentroSpaLua', external: true, primary: false }
       ]
     },
@@ -24,7 +24,7 @@
         'Catálogo digital interactivo para Consultora Elizabeth con revistas del ciclo vigente, búsqueda y filtrado por marca (Natura y Avon) y categoría, lista de pedido con cálculo estimado en MXN, pedidos especiales por código y envío directo por WhatsApp.',
       stack: ['HTML5', 'CSS3', 'JavaScript', 'Catálogo Digital', 'WhatsApp'],
       links: [
-        { label: 'Ver sitio', href: 'https://consultora-natura-eav.netlify.app/', external: true, primary: true },
+        { label: 'Ver Sitio', href: 'https://consultora-natura-eav.netlify.app/', external: true, primary: true },
         { label: 'Repositorio', href: 'https://github.com/AnselmoZu920/catalogo-elizabeth', external: true, primary: false }
       ]
     },
@@ -34,11 +34,10 @@
       image: 'assets/img/project-pokedex.webp',
       imageAlt: 'Vista previa de la aplicación PokéDex Interactiva',
       description:
-        'Aplicación web que consume la API pública PokéAPI para explorar Pokémon por páginas, consultar su número, imagen oficial y estadísticas base (HP, Ataque y Defensa) mediante tarjetas interactivas.',
+        'Aplicación web que consume PokéAPI con colores clásicos de Pokédex, búsqueda por nombre o número, paginación ordenada y tarjetas 3D con animación de volteo para consultar estadísticas base (Vida, Ataque, Defensa y Velocidad).',
       stack: ['HTML5', 'CSS3', 'JavaScript', 'PokéAPI', 'Fetch API'],
       links: [
-        { label: 'Abrir demo local', href: 'pokedex/index.html', external: false, primary: true },
-        { label: 'Sitio en Netlify', href: 'https://pokedexlaza.netlify.app/', external: true, primary: false },
+        { label: 'Ver Sitio', href: 'https://pokedexlaza.netlify.app/', external: true, primary: true },
         { label: 'Repositorio', href: 'https://github.com/AnselmoZu920/PokeDex', external: true, primary: false }
       ]
     },
@@ -51,7 +50,7 @@
         'Portafolio profesional modernizado con paleta neutra, navegación por pestañas, tema oscuro/claro, optimización de imágenes WebP y animaciones simplificadas sin dependencias pesadas.',
       stack: ['HTML5', 'CSS3', 'JavaScript', 'Accesibilidad', 'WebP'],
       links: [
-        { label: 'Ver sitio', href: 'https://anselmozu.netlify.app', external: true, primary: true },
+        { label: 'Ver Sitio', href: 'https://anselmozu.netlify.app', external: true, primary: true },
         { label: 'Repositorio', href: 'https://github.com/AnselmoZu920/Portafolio-LAZA', external: true, primary: false }
       ]
     }
