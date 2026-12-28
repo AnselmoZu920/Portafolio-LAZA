@@ -37,14 +37,28 @@
     const spriteWrap = document.createElement('div');
     spriteWrap.className = 'pokemon-sprite-wrap';
 
+    const spriteCandidates = [
+      `https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/${pokemon.id}.png`,
+      pokemon.sprites?.other?.['official-artwork']?.front_default,
+      `https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/${pokemon.id}.png`,
+      pokemon.sprites?.front_default,
+      'favicon.svg'
+    ].filter(Boolean);
+
     const img = document.createElement('img');
-    img.src =
-      pokemon.sprites?.other?.['official-artwork']?.front_default ||
-      pokemon.sprites?.front_default ||
-      '';
+    let spriteIndex = 0;
+    img.referrerPolicy = 'no-referrer';
+    img.decoding = 'async';
     img.alt = `Imagen de ${pokemon.name}`;
     img.width = 72;
     img.height = 72;
+    img.addEventListener('error', () => {
+      spriteIndex += 1;
+      if (spriteIndex < spriteCandidates.length) {
+        img.src = spriteCandidates[spriteIndex];
+      }
+    });
+    img.src = spriteCandidates[0];
     spriteWrap.appendChild(img);
 
     const info = document.createElement('div');
