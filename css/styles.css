@@ -1082,40 +1082,83 @@ a.contact-value:hover {
 }
 
 .project-footer {
-  padding: 0 18px 16px;
+  margin-top: auto;
+  padding: 14px 18px 18px;
+  border-top: 1px solid var(--border-subtle);
   display: flex;
+  flex-direction: column;
   align-items: center;
-  justify-content: space-between;
-  gap: 10px;
-  flex-wrap: wrap;
+  gap: 14px;
+}
+
+.project-footer .tag-list {
+  width: 100%;
+  justify-content: center;
+  gap: 6px;
+}
+
+.project-footer .tag {
+  padding: 3px 10px;
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  border-radius: var(--radius-pill);
+  background-color: transparent;
+  border: 1px solid var(--border-subtle);
+  color: var(--text-muted);
 }
 
 .project-quick-links {
+  width: 100%;
   display: flex;
   align-items: center;
-  gap: 8px;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
 }
 
 .link-chip {
   display: inline-flex;
   align-items: center;
+  justify-content: center;
   gap: 6px;
-  padding: 6px 10px;
-  font-size: 0.78rem;
-  font-weight: 500;
-  border-radius: 7px;
-  background-color: var(--bg-control);
-  border: 1px solid var(--border-subtle);
-  color: var(--text-primary);
+  padding: 8px 16px;
+  min-height: 36px;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  border-radius: var(--radius-sm);
   transition:
     border-color var(--transition-fast),
     color var(--transition-fast),
-    background-color var(--transition-fast);
+    background-color var(--transition-fast),
+    transform var(--transition-fast);
 }
 
-.link-chip:hover {
+.link-chip--primary {
+  background-color: var(--accent);
+  border: 1px solid var(--accent);
+  color: var(--accent-contrast);
+  min-width: 124px;
+}
+
+.link-chip--primary:hover {
+  background-color: var(--accent-hover);
+  border-color: var(--accent-hover);
+  color: var(--accent-contrast);
+  transform: translateY(-1px);
+}
+
+.link-chip--secondary {
+  background-color: var(--bg-control);
+  border: 1px solid var(--border-strong);
+  color: var(--text-primary);
+}
+
+.link-chip--secondary:hover {
+  background-color: var(--bg-control-hover);
   border-color: var(--accent-border);
   color: var(--accent);
+  transform: translateY(-1px);
 }
 
 /* ==========================================================================
