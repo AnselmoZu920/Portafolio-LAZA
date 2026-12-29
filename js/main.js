@@ -11,8 +11,7 @@
         'Sitio web editorial e interactivo para un centro de quiropráctica, rehabilitación física y cosmiatría avanzada. Incluye explorador con búsqueda de 31 tratamientos, selector de sucursales con mapas, horario en vivo y constructor de citas por WhatsApp.',
       stack: ['HTML5', 'CSS3', 'JavaScript', 'UI/UX', 'WhatsApp Booking'],
       links: [
-        { label: 'Ver Sitio', href: 'https://spalua.netlify.app', external: true, primary: true },
-        { label: 'Repositorio', href: 'https://github.com/AnselmoZu920/CentroSpaLua', external: true, primary: false }
+        { label: 'Ver Sitio', href: 'https://spalua.netlify.app', external: true, primary: true }
       ]
     },
     'catalogo-natura': {
@@ -24,8 +23,7 @@
         'Catálogo digital interactivo para Consultora Elizabeth con revistas del ciclo vigente, búsqueda y filtrado por marca (Natura y Avon) y categoría, lista de pedido con cálculo estimado en MXN, pedidos especiales por código y envío directo por WhatsApp.',
       stack: ['HTML5', 'CSS3', 'JavaScript', 'Catálogo Digital', 'WhatsApp'],
       links: [
-        { label: 'Ver Sitio', href: 'https://consultora-natura-eav.netlify.app/', external: true, primary: true },
-        { label: 'Repositorio', href: 'https://github.com/AnselmoZu920/catalogo-elizabeth', external: true, primary: false }
+        { label: 'Ver Sitio', href: 'https://consultora-natura-eav.netlify.app/', external: true, primary: true }
       ]
     },
     pokedex: {
